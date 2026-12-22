@@ -2,7 +2,7 @@
 
 Administración de los sistemas operativos de la empresa.
 
-**Autores:** Grupo 4 · Diego Collado ([@Colladin](https://github.com/Colladin)) · Bosco Perez · Nerea Jimenes · Hector Moran
+**Autores:** Grupo 4 · Diego Collado · Bosco Perez · Nerea Jimenes · Hector Moran
 
 ---
 
