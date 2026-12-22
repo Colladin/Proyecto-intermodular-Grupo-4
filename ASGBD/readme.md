@@ -2,7 +2,7 @@
 
 Base de datos `servibar` de la empresa, en **MySQL 8 sobre AWS RDS**.
 
-**Autores:** Grupo 4 · Diego Collado ([@Colladin](https://github.com/Colladin)) · Bosco Perez · Nerea Jimenes · Hector Moran
+**Autores:** Grupo 4 · Diego Collado · Bosco Perez · Nerea Jimenes · Hector Moran
 
 ---
 
